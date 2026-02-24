@@ -21,5 +21,9 @@ build/
 dist/
 *.egg-info/
 
+# OS
+.DS_Store
+Thumbs.db
+
 # Generated graph diagram
 graph.png

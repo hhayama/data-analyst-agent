@@ -21,7 +21,9 @@ if __name__ == "__main__":
     print("Graph diagram saved to graph.png")
 
     # Update the CSV path for your local dataset.
-    csv_path = "./data/cafe_sales.csv"
+    # csv_path = "./data/cafe_sales.csv"
+    # Airbnb dataset from https://www.kaggle.com/datasets/arianazmoudeh/airbnbopendata
+    csv_path = "./data/Airbnb_Open_Data.csv"
 
     print("\n=== Running Pipeline ===")
     agent.invoke_workflow(
